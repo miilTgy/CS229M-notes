@@ -1,5 +1,5 @@
-# 数学基础与 CS229M 学习笔记
+# Mathematical Foundations and CS229M Notes
 
-记录学习 CS229M 过程中用到的数学基础和课程要点。
+My notes on CS229M and the math behind it.
 
-目前已整理[矩阵分析](./Math/Matrix%20Analyze/)和[矩阵微积分](./Math/Matrix%20Calculus/)，课程笔记将随学习进度更新。
+So far, I’ve covered [matrix analysis](./Math/Matrix%20Analyze/) and [matrix calculus](./Math/Matrix%20Calculus/). I’ll add course notes as I go.
