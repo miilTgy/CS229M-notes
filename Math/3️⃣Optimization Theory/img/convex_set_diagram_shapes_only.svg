@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1450" height="520" viewBox="60 330 1410 520"
+     role="img" aria-label="Convex and nonconvex set diagrams without text">
+  <title>Convex and Nonconvex Set Diagrams</title>
+  <desc>Two transparent-background diagrams showing a convex set and a nonconvex set, without any text labels.</desc>
+
+  <!-- Left: convex set -->
+  <ellipse cx="397" cy="590" rx="296" ry="205"
+           fill="none" stroke="#3a82c4" stroke-width="4.5"/>
+  <line x1="193" y1="509" x2="573" y2="685"
+        stroke="#17a34a" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="193" cy="509" r="18" fill="#ffffff"/>
+  <circle cx="573" cy="685" r="18" fill="#ffffff"/>
+
+  <!-- Right: nonconvex set -->
+  <path d="M 851,385 H 1440 V 512 H 1001 V 666 H 1440 V 795 H 851 Z"
+        fill="none" stroke="#3a82c4" stroke-width="4.5" stroke-linejoin="miter"/>
+  <line x1="1258" y1="487" x2="1258" y2="694"
+        stroke="#dc2625" stroke-width="11"
+        stroke-dasharray="18 14" stroke-linecap="butt"/>
+  <circle cx="1258" cy="454" r="18" fill="#ffffff"/>
+  <circle cx="1258" cy="726" r="18" fill="#ffffff"/>
+</svg>
